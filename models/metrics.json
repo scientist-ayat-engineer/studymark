@@ -1,0 +1,37 @@
+{
+  "model": "LinearRegression",
+  "features": [
+    "hours",
+    "attendance",
+    "sleep",
+    "previous"
+  ],
+  "intercept": 4.340382171425496,
+  "coefficients": {
+    "hours": 3.2407483769247536,
+    "attendance": 0.18008337293930804,
+    "sleep": 1.3032871806867423,
+    "previous": 0.29674795978421925
+  },
+  "metrics": {
+    "r2": 0.9621,
+    "mae": 2.186,
+    "rmse": 2.719
+  },
+  "comparison": {
+    "linear_regression": {
+      "r2": 0.9621,
+      "mae": 2.186,
+      "rmse": 2.719
+    },
+    "random_forest": {
+      "r2": 0.9293,
+      "mae": 2.99,
+      "rmse": 3.716
+    }
+  },
+  "n_samples": 600,
+  "n_train": 480,
+  "n_test": 120,
+  "data_source": "synthetic (see ml/data.py)"
+}

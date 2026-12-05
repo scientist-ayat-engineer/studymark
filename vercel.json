@@ -1,0 +1,4 @@
+{
+  "functions": { "api/index.py": { "includeFiles": "{app,ml,models}/**" } },
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index.py" }]
+}

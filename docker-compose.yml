@@ -1,0 +1,15 @@
+services:
+  studymark:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY:-change-me}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      SEED_DEMO: ${SEED_DEMO:-1}
+    volumes:
+      - studymark-data:/data
+    restart: unless-stopped
+
+volumes:
+  studymark-data:

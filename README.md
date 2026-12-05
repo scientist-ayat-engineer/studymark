@@ -80,6 +80,11 @@ studymark/
 ├── Dockerfile · docker-compose.yml · vercel.json
 └── requirements*.txt
 ```
+## 🐳 Docker proof  C:\Users\Computer link\Downloads\studymark\studymark\docs\docker_screenshots\docker-build.png
+
+| Build | Images | Running container |
+|-------|--------|-------------------|
+| ![Docker build](docs\docker_screenshots\docker-build.png) | ![Docker images](docs/docker_screenshots/docker-images.png) | ![Containers](docs/docker_screenshots/docker-containers.png) |
 
 ## 🚀 Quick start
 

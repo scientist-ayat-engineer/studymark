@@ -19,7 +19,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)
 
-**[🌐 Live demo](https://your-app.vercel.app)** · **[📖 API docs](https://your-app.vercel.app/api/docs)** · **[🏗️ Architecture](docs/ARCHITECTURE.md)**
+**[🌐 Live demo](https://studymark-tawny.vercel.app)** · **[📖 API docs](https://studymark-tawny.vercel.app/api/docs)** · **[🏗️ Architecture](docs/ARCHITECTURE.md)**
 
 </div>
 
@@ -80,7 +80,7 @@ studymark/
 ├── Dockerfile · docker-compose.yml · vercel.json
 └── requirements*.txt
 ```
-## 🐳 Docker proof  C:\Users\Computer link\Downloads\studymark\studymark\docs\docker_screenshots\docker-build.png
+## 🐳 Docker proof 
 
 | Build | Images | Running container |
 |-------|--------|-------------------|
